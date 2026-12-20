@@ -16,27 +16,27 @@
 
 ## 🎯 シリーズ全体の構成（全12回予定）
 
-### Phase 1: 環境構築編（第1-3回）
-- 第1回：準備編（機材紹介・購入ガイド）
-- 第2回：環境構築＆Lチカ
-- 第3回：ボタンでLED制御
+✅ は公開済みの回です。動画とブログ記事のリンクから、各回の内容を見られます。
 
-### Phase 2: センサー編（第4-6回）
-- 第4回：照度センサー
-- 第5回：温度湿度センサー
-- 第6回：LCDに表示
-
-### Phase 3: Wi-Fi・IoT編（第7-9回）
-- 第7回：Wi-Fi接続
-- 第8回：Webサーバー
-- 第9回：クラウド連携（Ambient）
-
-### Phase 4: データ分析編（第10-11回）
-- 第10回：Pythonでデータ分析
-- 第11回：スプレッドシートでデータ分析
-
-### Phase 5: 総まとめ編（第12回）
-- 第12回：実践プロジェクト（環境モニタリングシステム完成）
+| 回 | 内容 | 動画 | ブログ | コード |
+|---|---|---|---|---|
+| **Phase 1: 環境構築編** | | | | |
+| 第1回 ✅ | 準備編（機材紹介・購入ガイド） | [YouTube](https://youtu.be/7xiOEnXxRmg) | [記事](https://thunderblog.org/electronic_work/raspberrypi-pico2w-iot-intro-setup) | — |
+| 第2回 ✅ | 環境構築＆Lチカ | [YouTube](https://youtu.be/OkLp90YZhvI) | [記事](https://thunderblog.org/electronic_work/raspberrypi-pico2w-iot-blink-led) | `lesson02_set_up/` |
+| 第3回 ✅ | ボタンでLED制御 | [YouTube](https://youtu.be/gZcQWe1X1FU) | [記事](https://thunderblog.org/electronic_work/raspberrypi-pico2w-iot-button-led) | `lesson03_switch/` |
+| **Phase 2: センサー編** | | | | |
+| 第4回 ✅ | 照度センサー（ADC・PWM） | [YouTube](https://youtu.be/gcrRGOuDVOM) | [記事](https://thunderblog.org/electronic_work/raspberrypi-pico2w-iot-light-sensor) | `lesson04_light_sensor/` |
+| 第5回 ✅ | 温度湿度センサー（DHT11・CSV保存） | [YouTube](https://youtu.be/i_RjBGsENLY) | [記事](https://thunderblog.org/electronic_work/raspberrypi-pico2w-iot-dht11) | `lesson05_temp_humidity/` |
+| 第6回 ✅ | LCDに表示（I2C） | [YouTube](https://youtu.be/dmSD5IhTokI) | [記事](https://thunderblog.org/electronic_work/raspberrypi-pico2w-iot-lcd-i2c) | `lesson06_lcd_display/` |
+| **Phase 3: Wi-Fi・IoT編** | | | | |
+| 第7回 | Wi-Fi接続（温湿度をスマホのブラウザで見る） | 準備中 | 準備中 | — |
+| 第8回 | Webサーバー（自動更新・スマホからLED操作など） | — | — | — |
+| 第9回 | クラウド連携（Ambient） | — | — | — |
+| **Phase 4: データ分析編** | | | | |
+| 第10回 | Pythonでデータ分析 | — | — | — |
+| 第11回 | スプレッドシートでデータ分析 | — | — | — |
+| **Phase 5: 総まとめ編** | | | | |
+| 第12回 | 実践プロジェクト（環境モニタリングシステム完成） | — | — | — |
 
 ## 📂 サンプルコード一覧
 
