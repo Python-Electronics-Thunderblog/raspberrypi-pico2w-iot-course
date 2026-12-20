@@ -56,6 +56,7 @@
 | `lesson06_lcd_display/01_i2c_scan.py` | I2Cスキャンで、つながっている相手のアドレスを調べる |
 | `lesson06_lcd_display/02_lcd_hello.py` | LCDに文字と数字を表示し、最後に画面を消す |
 | `lesson06_lcd_display/03_lcd_dht11.py` | 温湿度センサーDHT11の値を2秒ごとにLCDへ表示 |
+| `lesson06_lcd_display/04_lcd_dht11_robust.py` | おまけ: 03 を、LCDのケーブルを抜いても止まらず、挿し直すと表示が戻るようにした版 |
 
 ## 🛠 必要な準備物
 
